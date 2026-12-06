@@ -2,6 +2,14 @@
 
 An immersive 3D developer portfolio showcasing my journey in Computer Science, Artificial Intelligence, Machine Learning, and Software Development.
 
+<img width="1525" height="778" alt="image" src="https://github.com/user-attachments/assets/5c86e7f1-96ef-49bc-b2dc-645945b72925" />
+
+<img width="1526" height="778" alt="image" src="https://github.com/user-attachments/assets/9600fc40-d92f-47ea-b730-84b076bf9646" />
+
+<img width="1525" height="778" alt="image" src="https://github.com/user-attachments/assets/0a1ad961-ab23-4ae7-a7a6-55ce5868ed19" />
+
+
+
 **Live Portfolio:** [c-kendhe.github.io](https://c-kendhe.github.io)
 
 ---
@@ -122,7 +130,7 @@ The project explores satellite-derived indicators to support vegetation analysis
 
 | Category | Technologies |
 |---|---|
-| Programming Languages | Python, C++, Java |
+| Programming Languages | Python, C, C++, Java |
 | Data Analysis | NumPy, Pandas |
 | Database | MySQL |
 | Backend Development | Node.js, Express.js, TypeScript |
