@@ -1,0 +1,295 @@
+{
+  "identity": {
+    "name": "Chaitanya Kendhe",
+    "roleTitle": "Aspiring AI/ML Engineer",
+    "domain": "c-kendhe.github.io",
+    "location": "Pune, India",
+    "timezone": "Asia/Kolkata"
+  },
+  "about": {
+    "photo": "/media/profile.png",
+    "headline": "Intelligent systems, Python, and applied AI.",
+    "intro": "Aspiring AI/ML Engineer · B.Tech CSE (Second Year) at DY Patil International University, Pune.",
+    "bio": [
+      "I'm Chaitanya Kendhe, a second-year B.Tech Computer Science and Engineering student at DY Patil International University (SoCSEA), Akurdi, Pune, with a strong interest in Artificial Intelligence, Machine Learning, and Software Development.",
+      "My technical journey revolves around Python, C++, data structures, AI/ML concepts, and backend engineering. I enjoy experimenting with new technologies, participating in hackathons, and developing projects that combine practical engineering with intelligent systems.",
+      "Currently, I'm working towards becoming an AI/ML Engineer capable of designing, developing, and deploying intelligent systems—with a growing focus on Python development, applied machine learning, MLOps, model deployment, and scalable AI applications.",
+      "I believe the best way to understand technology is to build with it. My approach is centred around continuous learning, experimentation, and solving practical problems—understanding how systems work, why they work, and how to build them better."
+    ],
+    "availability": "B.Tech CSE (2nd Year) · DY Patil International University, Pune",
+    "contactLabel": "Email",
+    "contactValue": "chaitanyakendhe66@gmail.com",
+    "links": [
+      [
+        "GitHub",
+        "https://github.com/C-Kendhe"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/chaitanyakendhe06/"
+      ],
+      [
+        "X",
+        "https://x.com/C_Kendhe"
+      ],
+      [
+        "Email",
+        "mailto:chaitanyakendhe66@gmail.com"
+      ]
+    ],
+    "scope": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Python Development",
+      "MLOps"
+    ],
+    "blocks": [
+      [
+        "Education",
+        [
+          "B.Tech in Computer Science & Engineering · Second Year",
+          "DY Patil International University · School of Computer Science & Engineering (SoCSEA)",
+          "Akurdi, Pune, Maharashtra, India"
+        ]
+      ],
+      [
+        "Experience",
+        [
+          "Data Management & Verification Intern — Youth Organization for Joining, Action & Knowledge (YOJAK) · Pune, India",
+          "Verified field survey data for accuracy and consistency; identified eligible beneficiaries",
+          "Maintained digital beneficiary records via Community Learning Centre (CLC) Portal, School Leaving Certificate (SLC) Portal, and Government Service Portal (GSP)"
+        ]
+      ],
+      [
+        "Skills",
+        [
+          "Languages: Python · C++ · Java",
+          "Data Analysis & DB: NumPy · Pandas · MySQL",
+          "Backend & Deployment: Node.js · Express.js · TypeScript · Vercel · Serverless Functions",
+          "AI/ML & Geospatial: Machine Learning Fundamentals · AI Integration · QGIS · NDVI · NDWI · Satellite Imagery",
+          "Tools & Other: VS Code · Jupyter Notebook · Anaconda · Git · GitHub · CUDA Fundamentals · Eclipse IDE"
+        ]
+      ],
+      [
+        "Achievements",
+        [
+          "AMD Hackathon — Built Review2Action AI and SmartStock AI; ranked Top 30 projects globally in the final standings and Top 50 referrers on the hackathon leaderboard (Certificate earned)",
+          "SIH Internal Hackathon — Ranked 10th among 200+ teams in the university-level internal hackathon",
+          "Google Cloud Study Jams (GDGC) — Learned cloud computing and building, deploying, and scaling modern applications on Google Cloud Platform; earned Google Cloud Swag",
+          "YOJAK Internship — Completed internship in data management and verification",
+          "NASA Roman Space Telescope — Registered for the Nancy Grace Roman Space Telescope program"
+        ]
+      ],
+      [
+        "Focus Areas",
+        [
+          "Python — Programming fundamentals and practical development",
+          "Data Structures & Algorithms — Problem-solving, sorting, searching, complexity",
+          "Machine Learning & Math for AI/ML — ML fundamentals, mathematical foundations, practical applications",
+          "MLOps & CUDA — Model deployment workflows, production pipelines, GPU computing fundamentals",
+          "Software Development — Backend development, APIs, and Git workflows"
+        ]
+      ],
+      [
+        "Learning",
+        [
+          "Object-Oriented Programming in C++ Specialization — Coursera (University of London)",
+          "Data Structures Using Python: An Introduction — Coursera",
+          "Mathematics for AI/ML — Coursera",
+          "Machine Learning on Google Cloud — Coursera",
+          "Mastering Data Structures & Algorithms using C and C++ (Abdul Bari) — Udemy",
+          "Python Programming — Self-learning"
+        ]
+      ],
+      [
+        "Academic DB",
+        [
+          "Blood Bank Management System (Academic Project) — Relational database design with MySQL, SQL queries, donor information, and blood group records"
+        ]
+      ]
+    ]
+  },
+  "projects": [
+    {
+      "slot": "shield-tower",
+      "title": "Vericove",
+      "kind": "AI / Healthcare",
+      "headline": "AI-powered women's health intelligence and research discovery.",
+      "desc": "A women's health intelligence platform concept designed to explore symptom intelligence and connect structured symptom data with scientific research.",
+      "role": "In Development · Backend Foundation",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "Serverless",
+        "Vercel",
+        "Supabase (Considered)"
+      ],
+      "captions": [
+        "Backend Foundation",
+        "Planned Integrations"
+      ],
+      "url": "https://vericove-eta.vercel.app",
+      "sections": [
+        {
+          "label": "Implemented Foundation",
+          "title": "Serverless Validation & Consent Layer",
+          "body": "The project focuses on building a structured backend system that validates symptom-related inputs before connecting them with scientific research.",
+          "items": [
+            "Serverless symptom intelligence backend (Vercel-compatible)",
+            "Request validation and payload-size restrictions",
+            "Symptom, duration, and severity validation",
+            "Consent validation and structured API response handling"
+          ]
+        },
+        {
+          "label": "Planned Roadmap",
+          "title": "Research Discovery & AI Integrations",
+          "body": "Current status: Backend foundation implemented. PubMed and Gemini integrations are planned next and not yet connected.",
+          "items": [
+            "PubMed scientific research integration (planned)",
+            "Gemini AI integration for symptom intelligence (planned)",
+            "Supabase considered for future persistence",
+            "Category: AI / Healthcare Technology"
+          ]
+        }
+      ],
+      "github": "https://github.com/C-Kendhe/Vericove"
+    },
+    {
+      "slot": "btq",
+      "title": "Review2Action AI",
+      "kind": "AI / Full-Stack",
+      "headline": "Turning customer feedback into actionable intelligence.",
+      "desc": "An AI-powered review analysis platform prototype that lets users upload CSV files containing customer reviews and processes them through an automated AI analysis pipeline.",
+      "role": "AMD Hackathon · Top 30 Globally",
+      "tags": [
+        "Node.js",
+        "Express.js",
+        "TypeScript",
+        "AMD Token Factory",
+        "Qwen",
+        "Vercel"
+      ],
+      "captions": [
+        "Pipeline",
+        "Insights"
+      ],
+      "url": "https://review2action.vercel.app",
+      "sections": [
+        {
+          "label": "Overview",
+          "title": "Automated Review Analysis Pipeline",
+          "body": "Review2Action AI is an AI-powered review analysis platform designed to transform customer feedback into meaningful insights and actionable recommendations. Developed as part of a hackathon under Track 3.",
+          "items": [
+            "CSV-based customer review uploads",
+            "Automated review analysis pipeline",
+            "AI-generated insights and recommendations",
+            "Model integration using AMD Token Factory & Qwen"
+          ]
+        },
+        {
+          "label": "Architecture",
+          "title": "Backend API & Web Interface",
+          "body": "Built with a TypeScript and Express.js backend API for processing uploaded review datasets, paired with a web-based interface and deployed on Vercel.",
+          "items": [
+            "Node.js + Express.js + TypeScript backend API",
+            "AMD Token Factory API with Qwen model integration",
+            "Web-based interface for interacting with analysis results",
+            "Category: AI / Full-Stack Development"
+          ]
+        }
+      ],
+      "github": "https://github.com/C-Kendhe/Review2action"
+    },
+    {
+      "slot": "bynar",
+      "title": "SmartStock AI",
+      "kind": "AI / FinTech",
+      "headline": "Exploring AI-assisted stock analysis and forecasting.",
+      "desc": "A prototype exploring artificial intelligence in stock analysis and forecasting, featuring backend API development, sample forecasting functionality, and Vercel diagnostics.",
+      "role": "AMD Hackathon · Top 30 Globally",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "TypeScript",
+        "Vercel",
+        "Forecasting"
+      ],
+      "captions": [
+        "Forecasting API",
+        "Diagnostics"
+      ],
+      "url": "",
+      "sections": [
+        {
+          "label": "Development Work",
+          "title": "Structured Forecasting & Backend Routes",
+          "body": "SmartStock AI emphasizes structured data processing and AI-assisted financial insights through a clean Node.js and TypeScript backend.",
+          "items": [
+            "Sample stock forecasting functionality",
+            "Backend API development with SmartStock routes",
+            "Sample financial data integration",
+            "Deployment and API diagnostics through Vercel"
+          ]
+        },
+        {
+          "label": "Stack & Scope",
+          "title": "AI-Assisted Financial Insights",
+          "body": "Built as an exploratory prototype combining JavaScript, TypeScript, Node.js, and AI-assisted forecasting components.",
+          "items": [
+            "JavaScript, Node.js, and TypeScript backend",
+            "Vercel deployment & API diagnostics",
+            "AI-assisted forecasting components",
+            "Category: AI / Financial Technology"
+          ]
+        }
+      ],
+      "github": ""
+    },
+    {
+      "slot": "map",
+      "title": "SRISHTI-DRISHTI",
+      "kind": "Geospatial AI",
+      "headline": "Satellite-powered insights for watershed analysis.",
+      "desc": "A geospatial analysis platform concept focused on watershed monitoring and environmental assessment for Purandar, Pune district using 30-metre resolution satellite imagery.",
+      "role": "Team Jalnexx · Geospatial Analysis",
+      "tags": [
+        "QGIS",
+        "Satellite Imagery",
+        "NDVI",
+        "NDWI",
+        "30m Resolution"
+      ],
+      "captions": [
+        "NDVI & NDWI",
+        "Purandar Watershed"
+      ],
+      "url": "",
+      "sections": [
+        {
+          "label": "Key Areas",
+          "title": "Vegetation, Water-Body & Watershed Mapping",
+          "body": "Explores how satellite-derived indicators support vegetation analysis, water-body monitoring, and watershed planning for Purandar, Pune district.",
+          "items": [
+            "Satellite imagery analysis at 30-metre spatial resolution",
+            "NDVI-based vegetation health analysis",
+            "NDWI-based water-body detection and monitoring",
+            "Difference maps for temporal environmental comparison"
+          ]
+        },
+        {
+          "label": "Tools & Team",
+          "title": "Spatial Visualization with QGIS",
+          "body": "Developed with Team Jalnexx under Geospatial Technology / Environmental Intelligence.",
+          "items": [
+            "QGIS spatial analysis and map visualization",
+            "Multi-band satellite imagery & index computation",
+            "Study region: Purandar, Pune district",
+            "Team: Jalnexx"
+          ]
+        }
+      ],
+      "github": ""
+    }
+  ]
+}
