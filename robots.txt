@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://c-kendhe.github.io/sitemap.xml
+Sitemap: https://c-kendhe.github.io/Portfolio/sitemap.xml

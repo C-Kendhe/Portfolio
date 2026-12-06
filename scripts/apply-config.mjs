@@ -99,7 +99,7 @@ const aboutObj = {
   name: cfg.identity.name,
   roleTitle: cfg.identity.roleTitle,
   location: cfg.identity.location,
-  photo: cfg.about.photo || "/media/profile.png",
+  photo: cfg.about.photo || "/Portfolio/media/profile.png",
   headline: cfg.about.headline,
   intro: cfg.about.intro,
   bio: cfg.about.bio,
@@ -117,7 +117,7 @@ console.log("updated", path.basename(aboutJsPath));
 
 // 3. Update index.html
 let html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
-html = html.replace(/<title>[^<]*<\/title>/, `<title>${cfg.identity.name} — ${cfg.identity.roleTitle}</title>`);
+html = html.replace(/<title>[^<]*<\/title>/, `<title>${cfg.identity.name} | AI/ML Engineer Portfolio</title>`);
 html = html.replace(/<meta name="robots" content="noindex,nofollow">\s*/g, "");
 fs.writeFileSync(path.join(ROOT, "index.html"), html);
 console.log("updated index.html");
