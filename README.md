@@ -10,7 +10,7 @@ An immersive 3D developer portfolio showcasing my journey in Computer Science, A
 
 
 
-**Live Portfolio:** [c-kendhe.github.io](https://c-kendhe.github.io)
+**Live Portfolio:** [c-kendhe.github.io/Portfolio](https://c-kendhe.github.io/Portfolio/)
 
 ---
 
