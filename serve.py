@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Local-only server (127.0.0.1) with /Portfolio/ subpath + SPA fallback: python serve.py [port]"""
+"""Local-only server (127.0.0.1) with /chaitanya-kendhe-portfolio/ subpath + SPA fallback: python serve.py [port]"""
 import os, sys
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 ROOT = os.path.dirname(os.path.abspath(__file__))
 class H(SimpleHTTPRequestHandler):
     def send_head(self):
-        if self.path == "/Portfolio":
+        if self.path == "/chaitanya-kendhe-portfolio":
             self.path = "/"
-        elif self.path.startswith("/Portfolio/"):
-            self.path = self.path[len("/Portfolio"):]
+        elif self.path.startswith("/chaitanya-kendhe-portfolio/"):
+            self.path = self.path[len("/chaitanya-kendhe-portfolio"):]
         if not os.path.exists(self.translate_path(self.path)) and "." not in self.path.rsplit("/", 1)[-1]:
             self.path = "/index.html"
         return super().send_head()

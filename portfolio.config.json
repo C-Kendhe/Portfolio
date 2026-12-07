@@ -2,12 +2,12 @@
   "identity": {
     "name": "Chaitanya Kendhe",
     "roleTitle": "Aspiring AI/ML Engineer",
-    "domain": "c-kendhe.github.io/Portfolio",
+    "domain": "c-kendhe.github.io/chaitanya-kendhe-portfolio",
     "location": "Pune, India",
     "timezone": "Asia/Kolkata"
   },
   "about": {
-    "photo": "/Portfolio/media/profile.png",
+    "photo": "/chaitanya-kendhe-portfolio/media/profile.png",
     "headline": "Intelligent systems, Python, and applied AI.",
     "intro": "Aspiring AI/ML Engineer · B.Tech CSE (Second Year) at DY Patil International University, Pune.",
     "bio": [

@@ -99,7 +99,7 @@ const aboutObj = {
   name: cfg.identity.name,
   roleTitle: cfg.identity.roleTitle,
   location: cfg.identity.location,
-  photo: cfg.about.photo || "/Portfolio/media/profile.png",
+  photo: cfg.about.photo || "/chaitanya-kendhe-portfolio/media/profile.png",
   headline: cfg.about.headline,
   intro: cfg.about.intro,
   bio: cfg.about.bio,
